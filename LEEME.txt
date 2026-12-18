@@ -1,0 +1,21 @@
+ARCADE DE FIESTA
+================
+
+Página principal que reúne los tres juegos originales.
+
+Estructura:
+- index.html / styles.css: portal principal.
+- verdad-o-reto/: juego original Verdad o Reto.
+- adivina-personaje/: juego original Adivina el Personaje.
+- el-impostor/: juego original El Impostor.
+
+Para probar:
+1. Descomprime la carpeta completa.
+2. Abre arcade_fiesta en VS Code.
+3. Ejecuta index.html con Live Server.
+4. Selecciona uno de los tres juegos.
+
+IMPORTANTE:
+Mantén las carpetas de los juegos junto al index.html principal.
+No abras los index.html internos directamente si quieres regresar al portal mediante la navegación del navegador.
+Cada juego conserva sus archivos, manifest y service worker originales.

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101019">
+  <meta name="description" content="Arcade de Fiesta: elige entre tres juegos para compartir y divertirte.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <title>CHOREKITA GAMES</title>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Chorekita Games, inicio">
+        <img
+          src="./assets/logo-chorekitag.png"
+          alt="Chorekita Games"
+          class="brand-logo">
+        <span>CHOREKITA <b>GAMES</b></span>
+      </a>
+      <span class="edition">3 JUEGOS · 1 LUGAR</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span></span> TU NOCHE, TUS REGLAS <span></span></div>
+      <h1>¿A QUÉ<br><em>VAMOS A JUGAR?</em></h1>
+      <p>Reúne a tus amigos, elige un juego y que empiece la diversión.</p>
+      <div class="hero-stats">
+        <div><strong>03</strong><small>JUEGOS</small></div>
+        <i></i>
+        <div><strong>∞</strong><small>RONDAS DE DIVERSIÓN</small></div>
+      </div>
+    </section>
+
+    <section class="games" aria-label="Selecciona un juego">
+      <article class="game-card truth">
+        <div class="card-top"><span class="number">01 / FIESTA</span><span class="game-icon">🎯</span></div>
+        <div class="art art-truth" aria-hidden="true">
+          <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+          <span class="truth-token">¿?</span>
+          <span class="art-label">ATRÉVETE</span>
+        </div>
+        <div class="card-copy">
+          <span class="genre">PREGUNTAS · DESAFÍOS</span>
+          <h2>VERDAD <i>O</i> RETO</h2>
+          <p>Gira la ruleta, descubre quién juega y responde… o cumple el reto.</p>
+        </div>
+        <a class="launch" href="./verdad-o-reto/">
+          <span>JUGAR AHORA</span><b>↗</b>
+        </a>
+      </article>
+
+      <article class="game-card guess">
+        <div class="card-top"><span class="number">02 / INGENIO</span><span class="game-icon">🧩</span></div>
+        <div class="art art-guess" aria-hidden="true">
+          <span class="question-card q-one">?</span><span class="question-card q-two">?</span>
+          <span class="question-card q-three">?</span>
+          <span class="art-label">¿QUIÉN SOY?</span>
+        </div>
+        <div class="card-copy">
+          <span class="genre">PISTAS · PERSONAJES</span>
+          <h2>ADIVINA EL<br>PERSONAJE</h2>
+          <p>Descubre quién se esconde detrás de las pistas. ¡Cada pista cuenta!</p>
+        </div>
+        <a class="launch" href="./adivina-personaje/">
+          <span>JUGAR AHORA</span><b>↗</b>
+        </a>
+      </article>
+
+      <article class="game-card impostor">
+        <div class="card-top"><span class="number">03 / MISTERIO</span><span class="game-icon">🎭</span></div>
+        <div class="art art-impostor" aria-hidden="true">
+          <span class="mask">◉</span><span class="mask-shadow"></span>
+          <span class="art-label">¿QUIÉN MIENTE?</span>
+        </div>
+        <div class="card-copy">
+          <span class="genre">SECRETOS · SOSPECHAS</span>
+          <h2>EL IMPOSTOR</h2>
+          <p>Todos conocen la palabra… excepto alguien. Hablen, sospechen y descubran.</p>
+        </div>
+        <a class="launch" href="./el-impostor/">
+          <span>JUGAR AHORA</span><b>↗</b>
+        </a>
+      </article>
+    </section>
+
+    <footer>
+      <span>★ ARCADE DE FIESTA ★</span>
+      <p>Hecho para jugar juntos.</p>
+      <small>Selecciona un juego para comenzar</small>
+    </footer>
+  </main>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+    }
+  </script>
+</body>
+</html>

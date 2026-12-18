@@ -1,0 +1,30 @@
+VERDAD O RETO · VERSIÓN 2.2
+
+Incluye:
+- Banco de 80 verdades y 80 retos clasificados en cuatro niveles.
+- Ruleta visual de jugadores con flecha fija.
+- Ruleta visual de Verdad o Reto con flecha fija.
+- Flujo por etapas: primero se selecciona al jugador y después se abre la ruleta Verdad o Reto.
+- Nombre completo del jugador destacado al finalizar la primera ruleta.
+- Flecha superior corregida para apuntar hacia el segmento seleccionado.
+- Modalidad aleatoria o solo Verdad / solo Reto.
+- Selección de jugadores por ruleta o por orden.
+- Control de contenido repetido hasta agotar el banco.
+- Cambiar pregunta/reto y pasar sin penalización.
+- Marcador, rondas e historial de turnos.
+- Administración: agregar, editar, eliminar y buscar verdades y retos.
+- Activar y desactivar niveles por partida.
+- Persistencia local de contenido personalizado mediante localStorage.
+- Service Worker con caché actualizado para funcionamiento offline.
+
+PRUEBA LOCAL:
+1. Descomprime el ZIP.
+2. Abre la carpeta verdad_o_reto_v1 en Visual Studio Code.
+3. Ejecuta index.html con Live Server.
+4. Para probar la instalación PWA y el modo offline, utiliza un servidor local (Live Server) y después recarga la aplicación.
+
+NOTAS:
+- El banco inicial viene en prompts.js.
+- Las modificaciones hechas desde Administración se guardan en el navegador del dispositivo.
+- Los datos locales no se sincronizan entre dispositivos.
+- El juego permite pasar cualquier pregunta o reto sin penalización.

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10131d"><meta name="description" content="El Impostor: juego de palabras para compartir un solo celular, incluso sin conexión.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+<title>El Impostor</title>
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar"><div class="brand-mark">✦</div><div><div class="brand">EL IMPOSTOR</div><div class="brand-sub">¿QUIÉN NO SABE LA PALABRA?</div></div></header>
+<main>
+<section id="home" class="screen active hero-screen">
+<div class="eyebrow">UN JUEGO DE SOSPECHAS</div><div class="hero-icon">🎭</div><h1>¿Podrás descubrir<br><span>al impostor?</span></h1><p class="lead">Todos conocen la palabra… excepto una persona. Hablen, sospechen y descubran quién está fingiendo.</p>
+<div class="feature-row"><span>👥 3–12 jugadores</span></div>
+<button class="primary" id="startBtn">CREAR PARTIDA <span>→</span></button>
+<div class="tiny-note">Rápido de aprender. Difícil de engañar.</div>
+</section>
+<section id="setup" class="screen">
+<button class="back" data-go="home">← INICIO</button><div class="eyebrow">PREPARA LA PARTIDA</div><h2>Que comience<br>el juego.</h2>
+<label class="field-label" for="playerName">NOMBRE DE LOS JUGADORES</label><div class="add-row"><input id="playerName" maxlength="18" placeholder="Escribe un nombre" autocomplete="off"><button id="addPlayer" class="add-btn">＋</button></div>
+<div class="player-meta"><span id="playerCount">0 jugadores</span><button id="clearPlayers" class="text-btn">Limpiar lista</button></div><ul id="players" class="players-list"></ul>
+<div class="section-divider"></div><label class="field-label">CATEGORÍAS</label><p class="hint">Elige una o deja que el juego sorprenda. La categoría nunca se muestra durante la partida.</p><select id="category">
+    <option value="random">🎲 Todas las categorías</option>
+
+    <option value="cine">🎬 Cine</option>
+    <option value="peliculas">🍿 Películas</option>
+    <option value="animales">🐾 Animales</option>
+    <option value="comida">🍔 Comida</option>
+    <option value="utensilios">🍳 Utensilios</option>
+    <option value="lugares">🌎 Lugares</option>
+    <option value="profesiones">👨‍🍳 Profesiones</option>
+    <option value="deportes">⚽ Deportes</option>
+    <option value="musica">🎵 Música</option>
+
+    <option value="caricaturas">📺 Caricaturas</option>
+    <option value="novelas">🎭 Novelas</option>
+    <option value="series">🎞️ Series</option>
+    <option value="videojuegos">🎮 Videojuegos</option>
+    <option value="superheroes">🦸 Superhéroes</option>
+    <option value="villanos">😈 Villanos</option>
+    <option value="marcas">🏷️ Marcas</option>
+    <option value="personajes_mexicanos">🇲🇽 Personajes mexicanos</option>
+    <option value="instrumentos">🎸 Instrumentos musicales</option>
+    <option value="objetos_cotidianos">🧰 Objetos cotidianos</option>
+    <option value="bebidas">🥤 Bebidas</option>
+</select>
+<div class="section-divider"></div><label class="field-label">MODO DE JUEGO</label><div class="mode-options"><label class="mode-card selected"><input type="radio" name="timerMode" value="free" checked><span class="mode-icon">🌙</span><b>Modo libre</b><small>Sin límite de tiempo</small></label><label class="mode-card"><input type="radio" name="timerMode" value="timed"><span class="mode-icon">⏱️</span><b>Con tiempo</b><small>Temporizador de 2 min</small></label></div>
+<button class="primary" id="dealBtn">REPARTIR ROLES <span>→</span></button><p id="setupError" class="error" aria-live="polite"></p>
+</section>
+<section id="reveal" class="screen reveal-screen">
+<div class="eyebrow">REVELACIÓN SECRETA</div><div class="progress" id="progress">JUGADOR 1 DE 4</div><div class="reveal-card"><div class="card-top">EL IMPOSTOR <span>✦</span></div><div id="revealIcon" class="reveal-icon">🔒</div><h2 id="revealTitle">Alex</h2><p id="revealPrompt">Asegúrate de que nadie más vea la pantalla.</p><div id="roleResult" class="role-result hidden"><span id="roleTag" class="role-tag">TU PALABRA</span><strong id="roleWord">SARTÉN</strong><small id="roleHint">Memorízala y no la digas en voz alta.</small></div><button id="showRole" class="primary">MANTENER PRESIONADO NO · VER MI ROL</button></div>
+<p class="privacy-note">🔒 Pasa el celular únicamente cuando la pantalla esté cubierta.</p><button id="nextPlayer" class="secondary hidden">OCULTAR Y PASAR AL SIGUIENTE →</button>
+</section>
+<section id="discussion" class="screen">
+<div class="eyebrow">TODOS LISTOS</div><div class="hero-icon">🕵️</div><h2>Hora de<br><span>investigar.</span></h2><p class="lead">Por turnos, cada jugador da una pista sobre su palabra. El impostor debe improvisar sin ser descubierto.</p>
+<div id="timerPanel" class="timer-panel hidden"><div class="timer-label">TIEMPO PARA DEBATIR</div><div id="timer" class="timer">02:00</div><div class="timer-controls"><button id="timerToggle" class="secondary">PAUSAR</button><button id="timerReset" class="text-btn">REINICIAR</button></div></div>
+<div class="discussion-tip">💡 <b>Consejo:</b> no digas la palabra exacta. Da pistas sin hacerlo demasiado obvio.</div><button class="primary" id="voteBtn">IR A VOTACIÓN <span>→</span></button>
+</section>
+<section id="vote" class="screen">
+<div class="eyebrow">EL MOMENTO DE LA VERDAD</div><h2>¿Quién creen<br><span>que es?</span></h2><p class="hint">Elijan en voz alta a quién quieren acusar. Después revelen la respuesta.</p><div id="votePlayers" class="vote-list"></div><button class="primary" id="resultBtn" disabled>REVELAR IMPOSTOR <span>→</span></button>
+</section>
+<section id="result" class="screen result-screen">
+<div class="eyebrow">FIN DE LA PARTIDA</div><div class="hero-icon">🎭</div><h2 id="resultTitle">¡Era el impostor!</h2><div class="result-card"><small>EL IMPOSTOR ERA</small><strong id="impostorName">Martín</strong><div class="result-word">La palabra era: <b id="answerWord">SARTÉN</b></div></div><p class="lead" id="resultMessage">¿Lo descubrieron?</p><button class="primary" id="newGame">JUGAR OTRA VEZ ↻</button><button class="secondary" data-go="home">VOLVER AL INICIO</button>
+</section>
+</main><footer>EL IMPOSTOR <span>·</span> VERSIÓN 1.0</footer>
+</div><script src="app.js"></script>
+</body></html>

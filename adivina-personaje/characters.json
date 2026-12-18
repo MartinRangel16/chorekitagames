@@ -1,0 +1,2252 @@
+[
+  {
+    "category": "cine",
+    "name": "Cantinflas",
+    "difficulty": "facil",
+    "clues": [
+      "Su carrera comenzó en espectáculos populares",
+      "Su humor jugaba constantemente con el lenguaje",
+      "Interpretó a personajes de origen humilde",
+      "Su vestuario más famoso incluía pantalones holgados",
+      "Su manera de hablar parecía enredar las frases",
+      "Participó en La vuelta al mundo en 80 días",
+      "Su personaje se convirtió en símbolo de la comedia mexicana",
+      "Su humor verbal dio origen a una forma muy particular de hablar que incluso llegó a describirse con un término propio."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Salma Hayek",
+    "difficulty": "facil",
+    "clues": [
+      "Nació en el estado mexicano de Veracruz",
+      "Antes de Hollywood protagonizó una telenovela mexicana",
+      "Interpretó a Frida Kahlo en una película biográfica",
+      "Ha trabajado como actriz y productora",
+      "Compartió pantalla con Antonio Banderas en varios proyectos",
+      "Fue nominada al Óscar por interpretar a una pintora",
+      "Su película biográfica más conocida lleva el nombre de Frida",
+      "Su trayectoria internacional incluye una interpretación muy reconocida de una pintora mexicana de estilo intenso y autobiográfico."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Pedro Pascal",
+    "difficulty": "facil",
+    "clues": [
+      "Nació en Chile y creció en Estados Unidos",
+      "Participó en una serie ambientada en Westeros",
+      "Interpretó a un agente llamado Javier Peña",
+      "Protagonizó una serie basada en un videojuego",
+      "En otra serie protege a una niña llamada Ellie",
+      "También interpreta a un cazarrecompensas con casco",
+      "Ese personaje aparece en el universo Star Wars",
+      "Ha participado en grandes franquicias de ciencia ficción y fantasía, además de interpretar a un guerrero solitario de una galaxia muy lejana."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Tom Hanks",
+    "difficulty": "facil",
+    "clues": [
+      "Ha interpretado personajes en dramas y comedias",
+      "Prestó su voz a un juguete vaquero",
+      "Protagonizó una película ambientada en una isla desierta",
+      "Interpretó a un hombre que espera en una terminal",
+      "Fue un capitán en una película sobre un rescate marítimo",
+      "Ganó premios por Philadelphia y Forrest Gump",
+      "Su personaje más famoso en animación es Woody",
+      "Una de sus interpretaciones más queridas es la voz de un juguete vaquero que cobra vida cuando nadie lo observa."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Keanu Reeves",
+    "difficulty": "facil",
+    "clues": [
+      "Nació en Beirut y creció en Canadá",
+      "Tocó el bajo en una banda de rock",
+      "Interpretó a un héroe dentro de una realidad simulada",
+      "En una saga de acción es un asesino retirado",
+      "Su personaje suele vestir de negro y usar traje",
+      "La saga de acción lleva su propio apellido como título",
+      "También interpretó a Neo",
+      "Alcanzó fama mundial como un héroe de acción que domina las artes marciales y suele realizar sus propias acrobacias."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Dwayne Johnson",
+    "difficulty": "facil",
+    "clues": [
+      "Antes de actuar destacó en el deporte espectáculo",
+      "Su apodo deportivo hacía referencia a una roca",
+      "Protagonizó películas de acción y comedia",
+      "Prestó su voz a un semidiós polinesio",
+      "Ese personaje aparece en la película Moana",
+      "También encabezó la saga Rápidos y Furiosos",
+      "Es conocido mundialmente como The Rock",
+      "Antes de convertirse en estrella de cine, destacó en la lucha libre profesional bajo un apodo relacionado con una roca."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Meryl Streep",
+    "difficulty": "facil",
+    "clues": [
+      "Es reconocida por transformar su voz y acento",
+      "Interpretó a una editora de moda muy exigente",
+      "Protagonizó una película musical ambientada en Grecia",
+      "Ha recibido numerosos premios por su actuación",
+      "En una película comparte canciones de ABBA",
+      "Su personaje de moda se llama Miranda Priestly",
+      "La película de moda se titula El diablo viste a la moda",
+      "Ha ganado reconocimiento por transformarse en personajes muy distintos y por su extraordinaria versatilidad dramática."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Jackie Chan",
+    "difficulty": "facil",
+    "clues": [
+      "Comenzó su carrera en el cine de Hong Kong",
+      "Combina artes marciales con comedia física",
+      "Suele realizar muchas de sus propias acrobacias",
+      "En una saga viaja con un compañero llamado Tucker",
+      "Interpretó a un policía en varias películas",
+      "Su estilo incluye objetos cotidianos como herramientas de combate",
+      "Protagonizó Una pareja explosiva",
+      "Su carrera combina comedia física, artes marciales y escenas de acción que suelen ocurrir en pareja con otro detective."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Zendaya",
+    "difficulty": "facil",
+    "clues": [
+      "Comenzó trabajando en televisión juvenil",
+      "También ha desarrollado una carrera como cantante",
+      "Interpretó a una joven llamada Rue",
+      "Protagonizó una serie dramática sobre adolescentes",
+      "En el cine forma parte de una saga de superhéroes",
+      "Interpreta a MJ en las películas de Spider-Man",
+      "También protagoniza Dune como Chani",
+      "Además de actuar en cine, ha destacado en televisión y en producciones de ciencia ficción ambientadas en el espacio."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Emma Stone",
+    "difficulty": "facil",
+    "clues": [
+      "Es actriz estadounidense ganadora del Óscar",
+      "Interpretó a una aspirante a actriz en Los Ángeles",
+      "Protagonizó una comedia musical junto a Ryan Gosling",
+      "También dio vida a una villana de Disney",
+      "Su personaje más reciente en esa historia se llama Estella",
+      "Ganó el Óscar por La La Land y Pobres criaturas",
+      "Interpretó a Cruella de Vil",
+      "Ganó reconocimiento internacional por interpretar a una aspirante a actriz en un musical ambientado en Los Ángeles."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Joaquin Phoenix",
+    "difficulty": "intermedio",
+    "clues": [
+      "Nació en Puerto Rico y creció en una familia de artistas",
+      "Su hermano mayor también fue actor",
+      "Ha interpretado personajes de gran intensidad psicológica",
+      "Ganó un Óscar por encarnar a un comediante atormentado",
+      "Su personaje aparece en una película ambientada en Gotham",
+      "También interpretó a Napoleón",
+      "Su versión del villano se ríe de forma inquietante",
+      "Su interpretación de un villano de cómic mostró una risa perturbadora y le valió uno de los premios más importantes del cine."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Tilda Swinton",
+    "difficulty": "intermedio",
+    "clues": [
+      "Es conocida por sus transformaciones físicas",
+      "Ha trabajado con directores de cine independiente",
+      "Interpretó a una figura andrógina en una película de fantasía",
+      "En una saga fantástica fue una hechicera blanca",
+      "También apareció en el universo Marvel",
+      "Su personaje de Narnia se llama la Bruja Blanca",
+      "Interpretó a la Anciana en Doctor Strange",
+      "Es conocida por sus papeles de apariencia enigmática y por interpretar personajes de gran autoridad y misterio."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Benedict Cumberbatch",
+    "difficulty": "intermedio",
+    "clues": [
+      "Es actor británico de teatro, cine y televisión",
+      "Interpretó a un detective moderno en Londres",
+      "Prestó su voz a un dragón de una trilogía fantástica",
+      "En Marvel interpreta a un cirujano convertido en hechicero",
+      "Su personaje protege la realidad con arte místico",
+      "Su papel más conocido en televisión es Sherlock",
+      "Su personaje de Marvel es Stephen Strange",
+      "En el universo de superhéroes de Marvel interpreta a un neurocirujano que aprende artes místicas."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Rami Malek",
+    "difficulty": "intermedio",
+    "clues": [
+      "Nació en California en una familia de origen egipcio",
+      "Interpretó a un hacker socialmente aislado",
+      "Protagonizó la serie Mr. Robot",
+      "Ganó un Óscar por interpretar a un cantante británico",
+      "Su personaje lideraba una banda de rock muy famosa",
+      "La película biográfica se titula Bohemian Rhapsody",
+      "Interpretó a Freddie Mercury",
+      "Su papel más celebrado en una película biográfica fue el de un legendario vocalista británico de rock."
+    ]
+  },
+  {
+    "category": "cine",
+    "name": "Anya Taylor-Joy",
+    "difficulty": "intermedio",
+    "clues": [
+      "Nació en Miami y pasó parte de su infancia en Argentina",
+      "Habla español e inglés",
+      "Protagonizó una serie sobre ajedrez",
+      "En una película de terror interpretó a Thomasin",
+      "También protagonizó Furiosa",
+      "Su personaje de ajedrez se llama Beth Harmon",
+      "La serie se titula Gambito de dama",
+      "Protagonizó una serie sobre una joven prodigio del ajedrez que busca abrirse camino en un mundo competitivo."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "Titanic",
+    "difficulty": "facil",
+    "clues": [
+      "Su historia combina romance y tragedia",
+      "Está inspirada en un desastre marítimo real",
+      "Una joya azul tiene un papel importante",
+      "La historia sigue a dos jóvenes de distintas clases sociales",
+      "Un artista y una pasajera se conocen a bordo",
+      "La película fue dirigida por James Cameron",
+      "Sus protagonistas son Jack y Rose",
+      "Una historia de amor a bordo de un transatlántico termina convirtiéndose en una de las tragedias románticas más famosas del cine."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "Shrek",
+    "difficulty": "facil",
+    "clues": [
+      "Su protagonista prefiere vivir lejos de la gente",
+      "Un compañero muy hablador lo acompaña",
+      "La historia juega con los cuentos de hadas",
+      "Un burro se convierte en su amigo inseparable",
+      "El protagonista debe rescatar a una princesa",
+      "La princesa también guarda un secreto",
+      "El ogro se enamora de Fiona",
+      "Un ogro solitario descubre que la amistad y el amor pueden cambiar por completo su vida en un reino de cuentos."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "Coco",
+    "difficulty": "facil",
+    "clues": [
+      "Su historia gira alrededor de la memoria familiar",
+      "La música está prohibida en la casa del protagonista",
+      "Un niño quiere convertirse en músico",
+      "La trama ocurre durante una celebración mexicana",
+      "El protagonista viaja al mundo de los muertos",
+      "Un perro llamado Dante lo acompaña",
+      "La canción Recuérdame es fundamental",
+      "Una familia mexicana descubre que la música y los recuerdos pueden mantener vivos los lazos entre generaciones."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "Toy Story",
+    "difficulty": "facil",
+    "clues": [
+      "Los protagonistas pertenecen a un mundo secreto",
+      "La historia muestra lo que ocurre cuando nadie mira",
+      "Un vaquero teme perder su lugar",
+      "Un juguete espacial llega a la habitación",
+      "Woody y Buzz deben aprender a colaborar",
+      "La película fue el primer largometraje de Pixar",
+      "Los personajes principales son juguetes",
+      "En esta historia, los juguetes tienen una vida secreta cuando los humanos no están presentes."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "Harry Potter y la piedra filosofal",
+    "difficulty": "facil",
+    "clues": [
+      "Un niño descubre que su vida no era ordinaria",
+      "Una carta cambia su destino",
+      "La historia ocurre en parte en un colegio especial",
+      "Hay una escuela llamada Hogwarts",
+      "El protagonista tiene una cicatriz en la frente",
+      "Sus amigos principales son Ron y Hermione",
+      "La película adapta el primer libro de J. K. Rowling",
+      "Un joven descubre que pertenece a un mundo de magia y comienza sus estudios en una escuela extraordinaria."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "Jurassic Park",
+    "difficulty": "facil",
+    "clues": [
+      "La ciencia permite recrear criaturas extintas",
+      "Un parque temático se convierte en una pesadilla",
+      "Un empresario invita a expertos a una isla",
+      "Los visitantes descubren que los sistemas de seguridad fallan",
+      "Un T. rex escapa de su recinto",
+      "La película fue dirigida por Steven Spielberg",
+      "Los dinosaurios son la gran atracción",
+      "Un parque temático intenta traer criaturas prehistóricas de vuelta a la vida, pero el experimento se sale de control."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "Mi pobre angelito",
+    "difficulty": "facil",
+    "clues": [
+      "Una familia se prepara para viajar en vacaciones",
+      "Un niño termina solo en casa",
+      "Dos ladrones intentan entrar a la vivienda",
+      "El protagonista prepara trampas ingeniosas",
+      "La historia ocurre durante Navidad",
+      "Macaulay Culkin interpreta al niño",
+      "Los ladrones son conocidos como los bandidos mojados",
+      "Un niño debe arreglárselas solo en casa durante las fiestas mientras dos ladrones intentan entrar."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "Volver al futuro",
+    "difficulty": "facil",
+    "clues": [
+      "Un experimento cambia la vida de un adolescente",
+      "Un científico construye una máquina extraordinaria",
+      "El viaje depende de un vehículo modificado",
+      "El protagonista conoce a sus padres cuando eran jóvenes",
+      "Debe evitar alterar su propia existencia",
+      "El vehículo es un DeLorean",
+      "Doc Brown acompaña a Marty McFly",
+      "Un automóvil deportivo modificado permite viajar a través del tiempo y altera el destino de una familia."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "El rey león",
+    "difficulty": "facil",
+    "clues": [
+      "La historia transcurre en la sabana africana",
+      "Un cachorro debe enfrentar la pérdida de su padre",
+      "Dos amigos le enseñan a vivir sin preocupaciones",
+      "Un villano desea ocupar el trono",
+      "La frase Hakuna Matata se vuelve importante",
+      "Simba debe regresar para reclamar su lugar",
+      "Mufasa es el padre del protagonista",
+      "Un cachorro de león debe enfrentar la pérdida, asumir responsabilidades y recuperar el lugar que le corresponde."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "Los Vengadores",
+    "difficulty": "facil",
+    "clues": [
+      "Un equipo reúne héroes de distintas historias",
+      "Una amenaza extraterrestre llega a la Tierra",
+      "Un grupo debe aprender a trabajar unido",
+      "Nick Fury impulsa la iniciativa",
+      "La batalla final ocurre en Nueva York",
+      "Iron Man, Thor y Hulk forman parte del equipo",
+      "Loki es el antagonista principal",
+      "Un grupo de héroes con habilidades extraordinarias se une para defender la Tierra de una amenaza extraterrestre."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "El laberinto del fauno",
+    "difficulty": "intermedio",
+    "clues": [
+      "Combina fantasía oscura con un contexto histórico",
+      "Su historia ocurre en la España de posguerra",
+      "Una niña descubre un mundo subterráneo",
+      "Un fauno le propone completar tres pruebas",
+      "La protagonista se llama Ofelia",
+      "Fue dirigida por Guillermo del Toro",
+      "El capitán Vidal es una figura cruel de la historia",
+      "Una niña descubre un mundo fantástico y oscuro durante la posguerra española."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "Amélie",
+    "difficulty": "intermedio",
+    "clues": [
+      "Su protagonista observa detalles que otros pasan por alto",
+      "La historia ocurre en París",
+      "Una joven decide mejorar discretamente la vida de otros",
+      "La fotografía tiene una paleta verde y roja muy reconocible",
+      "La protagonista trabaja en un café",
+      "Su personaje principal se llama Amélie Poulain",
+      "Audrey Tautou interpreta a la protagonista",
+      "Una joven francesa transforma la vida de desconocidos mediante pequeños actos de bondad en París."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "Whiplash",
+    "difficulty": "intermedio",
+    "clues": [
+      "La historia explora la obsesión por la excelencia",
+      "Un estudiante busca destacar en un conservatorio",
+      "La tensión gira alrededor de la música",
+      "Un profesor exige resultados de manera abusiva",
+      "El instrumento central es la batería",
+      "Miles Teller interpreta al estudiante",
+      "J. K. Simmons interpreta al profesor Fletcher",
+      "Un baterista de jazz enfrenta una exigencia extrema por parte de un instructor que no acepta la mediocridad."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "Parásitos",
+    "difficulty": "intermedio",
+    "clues": [
+      "Una familia aprovecha una oportunidad laboral",
+      "La historia contrapone dos hogares muy distintos",
+      "Una casa moderna es un escenario central",
+      "Los engaños se acumulan poco a poco",
+      "La película mezcla humor negro y suspenso",
+      "Fue dirigida por Bong Joon-ho",
+      "Ganó el Óscar a mejor película",
+      "Una familia humilde entra a trabajar en la casa de otra familia y desencadena una cadena de engaños inesperados."
+    ]
+  },
+  {
+    "category": "peliculas",
+    "name": "El viaje de Chihiro",
+    "difficulty": "intermedio",
+    "clues": [
+      "Una niña entra en un mundo gobernado por espíritus",
+      "Sus padres sufren una transformación inesperada",
+      "La protagonista trabaja en una casa de baños",
+      "Debe recordar su identidad para regresar",
+      "Haku se convierte en su aliado",
+      "La película es una obra de Studio Ghibli",
+      "Fue dirigida por Hayao Miyazaki",
+      "Una niña queda atrapada en un mundo de espíritus y debe encontrar la manera de rescatar a sus padres."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Bob Esponja",
+    "difficulty": "facil",
+    "clues": [
+      "Vive en una ciudad bajo el mar",
+      "Su casa tiene una forma muy particular",
+      "Trabaja preparando comida rápida",
+      "Su mejor amigo es una estrella de mar",
+      "Su vecino toca el clarinete",
+      "Su jefe es un cangrejo",
+      "Vive en una piña",
+      "Su hogar está dentro de una fruta tropical gigante en el fondo del océano."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Los Simpson",
+    "difficulty": "facil",
+    "clues": [
+      "La familia vive en una ciudad ficticia de Estados Unidos",
+      "El padre trabaja en una planta nuclear",
+      "La madre tiene cabello azul",
+      "El hijo suele meterse en problemas",
+      "La hija toca el saxofón",
+      "Su vecino es Ned Flanders",
+      "La familia tiene tres hijos",
+      "Una familia de clase media vive situaciones disparatadas en una ciudad ficticia de Estados Unidos."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Tom y Jerry",
+    "difficulty": "facil",
+    "clues": [
+      "Sus protagonistas casi nunca hablan",
+      "La historia se basa en persecuciones",
+      "Uno es un gato y el otro un ratón",
+      "El ratón suele superar al gato",
+      "Sus episodios tienen humor físico",
+      "Fueron creados por William Hanna y Joseph Barbera",
+      "El gato se llama Tom",
+      "Un gato doméstico persigue sin descanso a un pequeño roedor, aunque sus planes casi siempre salen mal."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Scooby-Doo",
+    "difficulty": "facil",
+    "clues": [
+      "Un grupo viaja resolviendo misterios",
+      "Casi siempre hay una explicación humana detrás del monstruo",
+      "La pandilla usa una camioneta llamada Máquina del Misterio",
+      "Un perro acompaña a los jóvenes",
+      "El perro habla con una pronunciación peculiar",
+      "Le encantan las galletas Scooby",
+      "Su mejor amigo es Shaggy",
+      "Un grupo de jóvenes resuelve misterios acompañado por un perro que habla y tiene mucho apetito."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Dora la Exploradora",
+    "difficulty": "facil",
+    "clues": [
+      "La protagonista invita al público a participar",
+      "Suele pedir ayuda para encontrar el camino",
+      "Un mapa canta y ofrece indicaciones",
+      "Un mono es su compañero",
+      "Un zorro intenta robar objetos",
+      "La mochila habla y guarda herramientas",
+      "Su compañero mono se llama Botas",
+      "Una niña explora distintos lugares con ayuda de un mapa, una mochila y un compañero animal."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Las Chicas Superpoderosas",
+    "difficulty": "facil",
+    "clues": [
+      "Son tres niñas con habilidades extraordinarias",
+      "Protegen una ciudad llamada Saltadilla",
+      "Su creador es el profesor Utonio",
+      "Una de ellas es muy inteligente y seria",
+      "Otra es dulce y sensible",
+      "La tercera tiene carácter fuerte",
+      "Sus nombres son Bombón, Burbuja y Bellota",
+      "Tres pequeñas heroínas protegen su ciudad gracias a una mezcla de azúcar, flores y sustancias especiales."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Phineas y Ferb",
+    "difficulty": "facil",
+    "clues": [
+      "Dos hermanos aprovechan las vacaciones",
+      "Cada día construyen un invento enorme",
+      "Su hermana intenta delatarlos",
+      "Una mascota lleva una doble vida",
+      "El ornitorrinco es un agente secreto",
+      "Su enemigo es el doctor Doofenshmirtz",
+      "Los protagonistas son Phineas y Ferb",
+      "Dos hermanastros convierten cada día de vacaciones en un proyecto extraordinario mientras su mascota oculta otra identidad."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Popeye",
+    "difficulty": "facil",
+    "clues": [
+      "Es un marinero de fuerza extraordinaria",
+      "Tiene una voz y forma de hablar muy particulares",
+      "Suele enfrentarse a un rival enorme",
+      "Su pareja se llama Olivia",
+      "Una lata de comida le da energía",
+      "Su fuerza aumenta al comer espinacas",
+      "Su rival es Brutus",
+      "Cuando necesita recuperar fuerzas, este marinero obtiene energía de una lata de vegetales."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "He-Man",
+    "difficulty": "facil",
+    "clues": [
+      "Protege un reino fantástico",
+      "Su transformación ocurre al levantar una espada",
+      "Su compañero felino es un tigre",
+      "Su enemigo principal tiene rostro de calavera",
+      "La frase de transformación menciona el poder de Grayskull",
+      "Su identidad cotidiana es el príncipe Adam",
+      "Su rival es Skeletor",
+      "Un príncipe de Eternia se transforma para defender su reino de un poderoso hechicero."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Coraje, el perro cobarde",
+    "difficulty": "facil",
+    "clues": [
+      "Vive en una granja aislada",
+      "Sus dueños son una pareja de ancianos",
+      "A menudo debe protegerlos de criaturas extrañas",
+      "Aunque siente miedo, termina enfrentando peligros",
+      "Su dueña lo trata con cariño",
+      "La serie mezcla terror y comedia",
+      "Su dueña se llama Muriel",
+      "Un perro asustadizo vive aventuras sobrenaturales en una granja aislada junto a sus dueños."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Daria",
+    "difficulty": "intermedio",
+    "clues": [
+      "Es una adolescente observadora y sarcástica",
+      "No suele entusiasmarse con la popularidad",
+      "Su mejor amiga es una artista",
+      "Tiene una hermana menor muy distinta a ella",
+      "La serie satiriza la vida escolar",
+      "Su apellido es Morgendorffer",
+      "Su voz original fue interpretada por Tracy Grandstaff",
+      "Su sarcasmo y mirada crítica la distinguen de los adolescentes optimistas que la rodean."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Samurai Jack",
+    "difficulty": "intermedio",
+    "clues": [
+      "Un guerrero viaja a un futuro dominado por el mal",
+      "Su misión es regresar a su época",
+      "Un demonio cambia el curso de su vida",
+      "Su arma principal es una katana",
+      "Su enemigo es Aku",
+      "La serie fue creada por Genndy Tartakovsky",
+      "El protagonista viste un kimono blanco",
+      "Un samurái viaja por un futuro dominado por su enemigo y busca regresar a su época."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Steven Universe",
+    "difficulty": "intermedio",
+    "clues": [
+      "Un joven vive con seres extraterrestres protectores",
+      "La música y los sentimientos son centrales",
+      "Sus guardianas son gemas humanoides",
+      "Puede fusionarse con otras gemas",
+      "Su madre fue una líder importante",
+      "Su gema está en el ombligo",
+      "Su madre se llamaba Rose Quartz",
+      "Un joven descubre que forma parte de una familia vinculada a unas poderosas gemas alienígenas."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "Arnold",
+    "difficulty": "intermedio",
+    "clues": [
+      "Es un niño que vive en una gran ciudad",
+      "Su cabeza tiene una forma muy característica",
+      "Vive con sus abuelos en una pensión",
+      "Ayuda con frecuencia a sus vecinos",
+      "Su mejor amigo es Gerald",
+      "Una compañera está enamorada de él",
+      "Su apellido es Shortman",
+      "Un niño de cabeza alargada vive en una ciudad ficticia y suele imaginar grandes aventuras."
+    ]
+  },
+  {
+    "category": "caricaturas",
+    "name": "El laboratorio de Dexter",
+    "difficulty": "intermedio",
+    "clues": [
+      "Un niño esconde un espacio secreto en casa",
+      "Su hermana suele entrar sin permiso",
+      "Sus inventos pueden causar problemas",
+      "Tiene un acento muy marcado",
+      "Su laboratorio está detrás de una puerta oculta",
+      "Su hermana se llama Dee Dee",
+      "La serie lleva el nombre de su protagonista",
+      "Un pequeño genio construye inventos secretos en un laboratorio escondido de su casa."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "Rubí",
+    "difficulty": "facil",
+    "clues": [
+      "La protagonista desea una vida de lujo",
+      "La belleza influye en muchas de sus decisiones",
+      "Su ambición afecta sus relaciones",
+      "La historia gira alrededor de un triángulo amoroso",
+      "La protagonista manipula a personas cercanas",
+      "Bárbara Mori interpretó el papel en una versión famosa",
+      "Su personaje principal se llama Rubí",
+      "Una joven ambiciosa utiliza su belleza y determinación para intentar salir de la pobreza."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "Teresa",
+    "difficulty": "facil",
+    "clues": [
+      "La protagonista busca salir de la pobreza",
+      "Su inteligencia le ayuda a manipular situaciones",
+      "El dinero y el estatus son temas centrales",
+      "La protagonista estudia y busca ascender socialmente",
+      "Su historia incluye a Mariano y Arturo",
+      "Angelique Boyer protagonizó una versión popular",
+      "La protagonista se llama Teresa Chávez",
+      "Una mujer inteligente y decidida sacrifica sus sentimientos para alcanzar una vida de lujo."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "Rebelde",
+    "difficulty": "facil",
+    "clues": [
+      "La historia ocurre en una escuela privada",
+      "La música une a varios estudiantes",
+      "Los protagonistas forman una banda",
+      "El uniforme escolar es muy reconocible",
+      "La banda ficticia se llama RBD",
+      "Mía, Miguel, Roberta y Diego son personajes centrales",
+      "La historia transcurre en el Elite Way School",
+      "Un grupo de estudiantes de una escuela privada forma una banda musical que alcanza gran popularidad."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "La Usurpadora",
+    "difficulty": "facil",
+    "clues": [
+      "Dos mujeres físicamente idénticas intercambian vidas",
+      "Una de ellas es ambiciosa y cruel",
+      "La otra tiene un carácter más noble",
+      "La historia gira alrededor de una familia adinerada",
+      "Gabriela Spanic interpretó a las dos mujeres",
+      "Las protagonistas son Paola y Paulina",
+      "Una suplanta la identidad de la otra",
+      "Dos mujeres físicamente idénticas intercambian sus vidas y provocan una complicada confusión familiar."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "María la del Barrio",
+    "difficulty": "facil",
+    "clues": [
+      "La protagonista tiene un origen humilde",
+      "Su vida cambia al entrar en una familia rica",
+      "La historia presenta conflictos de clase",
+      "La protagonista se enamora de Luis Fernando",
+      "Una villana llamada Soraya es recordada por sus escenas",
+      "Thalía interpreta a la protagonista",
+      "La protagonista se llama María Hernández",
+      "Una joven de origen humilde llega a vivir a una zona elegante de la capital y enfrenta prejuicios sociales."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "Marimar",
+    "difficulty": "facil",
+    "clues": [
+      "La protagonista vive cerca de la costa",
+      "Su historia comienza en un entorno humilde",
+      "Una familia poderosa la desprecia",
+      "La protagonista sufre una transformación personal",
+      "Sergio Santibáñez es su interés amoroso",
+      "Thalía interpretó al personaje",
+      "Su apodo aparece en el título",
+      "Una muchacha criada en la costa cambia su destino después de enamorarse de un hombre de otra clase social."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "Rosa Salvaje",
+    "difficulty": "facil",
+    "clues": [
+      "La protagonista crece en un entorno humilde",
+      "Tiene una personalidad espontánea",
+      "Su vida cambia al conocer a una familia rica",
+      "La historia mezcla romance y diferencias sociales",
+      "Verónica Castro encabezó el elenco",
+      "La protagonista suele ser recordada por su carácter",
+      "Su nombre aparece en el título",
+      "Una mujer de carácter fuerte y origen humilde se enfrenta a las convenciones de la alta sociedad."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "Cuna de Lobos",
+    "difficulty": "facil",
+    "clues": [
+      "La historia está llena de intrigas familiares",
+      "Una matriarca domina a su familia",
+      "La ambición por el poder mueve la trama",
+      "Un parche en el ojo es parte de una imagen icónica",
+      "La villana principal es Catalina Creel",
+      "María Rubio interpretó a la matriarca",
+      "La trama gira en torno a secretos y herencias",
+      "Una familia adinerada oculta secretos, ambiciones y conflictos alrededor de una mujer dominante."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "Destilando Amor",
+    "difficulty": "facil",
+    "clues": [
+      "La historia se desarrolla en el mundo del tequila",
+      "La protagonista trabaja en el campo",
+      "El romance se complica por diferencias sociales",
+      "La hacienda y los agaves son parte del paisaje",
+      "Angélica Rivera interpretó a la protagonista",
+      "El personaje central es Teresa Hernández, conocida como Gaviota",
+      "El título alude a una bebida mexicana",
+      "Una historia de amor y superación gira alrededor de una bebida tradicional elaborada con agave."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "Soy tu Dueña",
+    "difficulty": "facil",
+    "clues": [
+      "La protagonista hereda una hacienda",
+      "Tras una decepción decide cambiar de carácter",
+      "La historia ocurre en un entorno rural",
+      "El romance principal involucra a José Miguel",
+      "Lucero interpreta a la protagonista",
+      "La protagonista se llama Valentina Villalba",
+      "Su historia gira alrededor de una mujer independiente",
+      "Una mujer hereda una hacienda y debe defender su independencia frente a quienes quieren controlarla."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "El privilegio de amar",
+    "difficulty": "intermedio",
+    "clues": [
+      "La historia explora secretos entre madres e hijas",
+      "Una joven busca abrirse camino como modelo",
+      "La trama incluye una familia acomodada",
+      "La protagonista descubre verdades sobre su origen",
+      "Adela Noriega interpreta a Cristina",
+      "Helena Rojo forma parte del elenco central",
+      "La historia se centra en Cristina y Luciana",
+      "Una joven descubre secretos sobre su origen mientras busca el amor y su lugar en el mundo."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "Amor real",
+    "difficulty": "intermedio",
+    "clues": [
+      "La trama ocurre en el México del siglo XIX",
+      "Un matrimonio por conveniencia cambia el destino de una joven",
+      "La historia tiene vestuario de época",
+      "La protagonista se debate entre dos amores",
+      "Adela Noriega interpreta a Matilde",
+      "Fernando Colunga interpreta a Manuel",
+      "La historia es una adaptación de una novela histórica",
+      "Un romance ambientado en el siglo XIX enfrenta diferencias sociales y conflictos familiares."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "Corazón salvaje",
+    "difficulty": "intermedio",
+    "clues": [
+      "La historia combina romance y aventura",
+      "Su ambientación recuerda al México del siglo XIX",
+      "Un hombre marcado por su pasado busca justicia",
+      "La protagonista pertenece a una familia acomodada",
+      "Eduardo Palomo interpretó a Juan del Diablo",
+      "Edith González protagonizó una versión muy recordada",
+      "El personaje central lleva el apodo del título",
+      "Una mujer de origen humilde alcanza riqueza, pero descubre que el dinero no elimina el sufrimiento."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "Los ricos también lloran",
+    "difficulty": "intermedio",
+    "clues": [
+      "La protagonista pasa de la pobreza a un mundo de riqueza",
+      "Una familia adinerada está en el centro de la trama",
+      "La versión original fue un éxito internacional",
+      "Verónica Castro encabezó el elenco original",
+      "La protagonista se llama Mariana Villarreal",
+      "Su historia incluye a Luis Alberto",
+      "El título contradice dos mundos sociales",
+      "Una mujer madura replantea su vida sentimental y personal después de atravesar una crisis matrimonial."
+    ]
+  },
+  {
+    "category": "novelas",
+    "name": "Mirada de mujer",
+    "difficulty": "intermedio",
+    "clues": [
+      "La historia aborda una relación con diferencia de edad",
+      "La protagonista atraviesa una crisis matrimonial",
+      "La trama se enfoca en una mujer madura",
+      "Angélica Aragón interpretó a María Inés",
+      "Ari Telch interpreta a Alejandro",
+      "La serie fue una producción de TV Azteca",
+      "Su título alude a una perspectiva femenina",
+      "Una historia de amor apasionado se desarrolla entre personajes marcados por la aventura y el mar."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "Friends",
+    "difficulty": "facil",
+    "clues": [
+      "La historia sigue a un grupo de amigos adultos",
+      "Se reúnen con frecuencia en una cafetería",
+      "Varios viven en departamentos frente a frente",
+      "Uno trabaja como paleontólogo",
+      "Una pareja central tiene una relación intermitente",
+      "La cafetería se llama Central Perk",
+      "Rachel, Ross, Monica, Chandler, Joey y Phoebe son protagonistas",
+      "Seis amigos comparten sus vidas, romances y problemas cotidianos en dos departamentos de Nueva York."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "Breaking Bad",
+    "difficulty": "facil",
+    "clues": [
+      "La historia comienza con un profesor de química",
+      "Un diagnóstico cambia sus prioridades",
+      "Se asocia con un antiguo alumno",
+      "Fabrican una droga ilegal",
+      "Un abogado llamado Saul Goodman aparece en la historia",
+      "El protagonista adopta el alias Heisenberg",
+      "Bryan Cranston interpreta a Walter White",
+      "Un profesor de química recibe un diagnóstico grave y termina involucrado en la fabricación de drogas."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "La casa de papel",
+    "difficulty": "facil",
+    "clues": [
+      "Un grupo planea un atraco cuidadosamente",
+      "Los integrantes usan nombres de ciudades",
+      "Una máscara se vuelve símbolo de la historia",
+      "El líder dirige el plan desde fuera",
+      "La banda toma rehenes en un edificio estatal",
+      "El plan se conoce como el del Profesor",
+      "La máscara representa a Salvador Dalí",
+      "Una banda de delincuentes utiliza nombres de ciudades y un elaborado plan para realizar un gran atraco."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "Seinfeld",
+    "difficulty": "facil",
+    "clues": [
+      "La historia sigue a un grupo de amigos adultos",
+      "Su humor observa situaciones cotidianas",
+      "El protagonista trabaja como comediante",
+      "Un vecino excéntrico aparece con frecuencia",
+      "Una amiga del grupo es Elaine",
+      "La serie transcurre principalmente en Nueva York",
+      "Jerry Seinfeld interpreta una versión ficticia de sí mismo",
+      "Un comediante ficticio y sus amigos convierten situaciones cotidianas en el centro de episodios aparentemente insignificantes."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "Stranger Things",
+    "difficulty": "facil",
+    "clues": [
+      "La historia comienza con una desaparición",
+      "Un grupo de amigos juega juegos de mesa",
+      "Una niña tiene habilidades psíquicas",
+      "Un mundo paralelo amenaza al pueblo",
+      "La historia está ambientada en los años ochenta",
+      "La niña se llama Eleven",
+      "El pueblo se llama Hawkins",
+      "Un grupo de niños se enfrenta a sucesos sobrenaturales relacionados con una dimensión paralela."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "The Walking Dead",
+    "difficulty": "facil",
+    "clues": [
+      "Un grupo intenta sobrevivir tras el colapso social",
+      "Los muertos regresan a la vida",
+      "La historia sigue a distintos grupos de supervivientes",
+      "Un sheriff despierta en un hospital",
+      "Los enemigos son llamados caminantes",
+      "Rick Grimes es uno de los protagonistas",
+      "La serie adapta un cómic de Robert Kirkman",
+      "Un policía despierta en un mundo devastado donde los muertos caminan y amenazan a los vivos."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "Merlina",
+    "difficulty": "facil",
+    "clues": [
+      "La protagonista pertenece a una familia muy peculiar",
+      "Tiene una personalidad fría y sarcástica",
+      "Estudia en una academia para jóvenes diferentes",
+      "Una mano independiente la acompaña",
+      "Investiga una serie de misterios",
+      "Su compañera de habitación es Enid",
+      "Jenna Ortega interpreta a la protagonista",
+      "Una adolescente de una familia excéntrica investiga misterios en una academia muy peculiar."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "Dr. House",
+    "difficulty": "facil",
+    "clues": [
+      "El protagonista es un médico brillante y difícil",
+      "Dirige un equipo de diagnóstico",
+      "Suele desconfiar de las explicaciones sencillas",
+      "Camina con ayuda de un bastón",
+      "Su mejor amigo es el doctor Wilson",
+      "Tiene una adicción a los analgésicos",
+      "Hugh Laurie interpreta al doctor Gregory House",
+      "Un médico brillante, sarcástico y adicto a los analgésicos resuelve diagnósticos difíciles."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "Malcolm",
+    "difficulty": "facil",
+    "clues": [
+      "La historia sigue a una familia numerosa",
+      "El protagonista rompe la cuarta pared",
+      "Uno de sus hermanos es militar",
+      "La familia vive con recursos limitados",
+      "El protagonista tiene una inteligencia excepcional",
+      "Su padre se llama Hal",
+      "Frankie Muniz interpreta al personaje principal",
+      "Un adolescente inteligente crece en una familia caótica donde sus hermanos también tienen personalidades muy particulares."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "El juego del calamar",
+    "difficulty": "facil",
+    "clues": [
+      "Personas endeudadas aceptan una competencia peligrosa",
+      "Los participantes visten uniformes numerados",
+      "Los juegos infantiles tienen consecuencias extremas",
+      "Una muñeca aparece en el primer juego",
+      "El premio económico crece con cada eliminación",
+      "El protagonista es Seong Gi-hun",
+      "La serie es una producción surcoreana",
+      "Personas endeudadas participan en juegos infantiles con consecuencias extremadamente peligrosas."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "Dark",
+    "difficulty": "intermedio",
+    "clues": [
+      "La historia comienza con la desaparición de un niño",
+      "Una cueva conecta distintos momentos históricos",
+      "Varias familias guardan secretos",
+      "La trama ocurre en un pueblo alemán",
+      "El tiempo y los ciclos son temas centrales",
+      "El pueblo se llama Winden",
+      "Jonas Kahnwald es un personaje clave",
+      "Un pueblo alemán esconde una red de secretos familiares y viajes temporales que atraviesan generaciones."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "The Office",
+    "difficulty": "intermedio",
+    "clues": [
+      "La historia adopta formato de falso documental",
+      "Los personajes trabajan en una empresa de papel",
+      "Un jefe cree ser muy gracioso",
+      "La oficina está en Scranton",
+      "Jim suele hacer bromas a Dwight",
+      "Michael Scott dirige la sucursal",
+      "La versión estadounidense está protagonizada por Steve Carell",
+      "El día a día de una oficina se convierte en comedia mediante entrevistas a cámara y situaciones incómodas."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "Black Mirror",
+    "difficulty": "intermedio",
+    "clues": [
+      "Cada episodio presenta una historia independiente",
+      "La tecnología suele tener consecuencias inquietantes",
+      "La serie explora dilemas sociales",
+      "Algunas historias muestran futuros cercanos",
+      "No tiene un elenco protagonista fijo",
+      "Su creador es Charlie Brooker",
+      "El título alude a pantallas apagadas",
+      "Cada episodio presenta una historia independiente sobre tecnología y sus consecuencias inquietantes."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "The Crown",
+    "difficulty": "intermedio",
+    "clues": [
+      "La historia dramatiza una monarquía europea",
+      "Abarca varias décadas del siglo veinte y veintiuno",
+      "El reparto cambia para representar el paso del tiempo",
+      "La protagonista central es una reina",
+      "Incluye a Winston Churchill en sus primeras temporadas",
+      "La trama sigue el reinado de Isabel segunda",
+      "La producción es británica",
+      "Un drama histórico retrata la vida de la familia real británica a lo largo de varias décadas."
+    ]
+  },
+  {
+    "category": "series",
+    "name": "Better Call Saul",
+    "difficulty": "intermedio",
+    "clues": [
+      "La historia sigue a un abogado antes de ser famoso",
+      "Su protagonista trabaja con casos pequeños",
+      "Su hermano es un abogado prestigioso",
+      "La serie comparte universo con Breaking Bad",
+      "El protagonista adopta una identidad comercial llamativa",
+      "Su nombre original es Jimmy McGill",
+      "Bob Odenkirk interpreta al personaje",
+      "Un abogado astuto y poco convencional intenta abrirse camino en el mundo legal de Albuquerque."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Minecraft",
+    "difficulty": "facil",
+    "clues": [
+      "Su mundo está formado por bloques",
+      "Permite construir casi cualquier estructura",
+      "La exploración incluye cuevas y criaturas",
+      "De noche aparecen enemigos",
+      "Un personaje clásico viste camisa azul",
+      "El objetivo puede ser derrotar al Ender Dragon",
+      "El personaje inicial se llama Steve",
+      "En este mundo de bloques, los jugadores pueden construir casi cualquier cosa y explorar paisajes generados por computadora."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Mario Bros.",
+    "difficulty": "facil",
+    "clues": [
+      "Su protagonista es un personaje de Nintendo",
+      "Suele rescatar a una princesa",
+      "Su hermano viste de verde",
+      "Los escenarios incluyen tuberías y hongos",
+      "Un enemigo con caparazón suele aparecer",
+      "La princesa se llama Peach",
+      "El protagonista es un fontanero con bigote",
+      "Un héroe bigotudo debe recorrer mundos llenos de tuberías, monedas y enemigos para rescatar a una princesa."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Fortnite",
+    "difficulty": "facil",
+    "clues": [
+      "Es conocido por sus partidas de supervivencia",
+      "Incluye construcción en su modo clásico",
+      "Un autobús vuela antes de cada partida",
+      "Los jugadores aterrizan en una isla",
+      "Su mapa cambia con frecuencia",
+      "El objetivo es quedar como último jugador o equipo",
+      "Su desarrollador es Epic Games",
+      "Un juego de supervivencia enfrenta a numerosos participantes en una isla que se vuelve cada vez más pequeña."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Grand Theft Auto V",
+    "difficulty": "facil",
+    "clues": [
+      "La historia transcurre en una ciudad ficticia inspirada en Los Ángeles",
+      "Permite controlar a varios protagonistas",
+      "Las misiones incluyen robos y persecuciones",
+      "Un personaje es un ex ladrón",
+      "Otro es un joven de barrios humildes",
+      "El tercero es impredecible y violento",
+      "Los protagonistas son Michael, Franklin y Trevor",
+      "Esta entrega de una saga criminal permite alternar entre tres protagonistas que viven en una ciudad inspirada en Los Ángeles."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Pac-Man",
+    "difficulty": "facil",
+    "clues": [
+      "Su protagonista recorre laberintos",
+      "Debe comer puntos para avanzar",
+      "Cuatro enemigos lo persiguen",
+      "Los frutos aparecen como bonificaciones",
+      "Los enemigos cambian de comportamiento",
+      "Las píldoras grandes permiten comer fantasmas",
+      "El personaje es una esfera amarilla",
+      "Un personaje amarillo recorre laberintos mientras come puntos y evita fantasmas de distintos colores."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Free Fire",
+    "difficulty": "facil",
+    "clues": [
+      "Es un juego de disparos para móviles",
+      "Sus partidas reúnen a muchos jugadores",
+      "Los participantes buscan armas y equipo",
+      "El mapa se reduce con el paso del tiempo",
+      "Tiene personajes con habilidades distintas",
+      "Su modo más conocido es battle royale",
+      "Garena lo publica",
+      "Un juego móvil de supervivencia enfrenta a decenas de jugadores en una isla hasta que solo queda uno."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "The Legend of Zelda",
+    "difficulty": "facil",
+    "clues": [
+      "Su protagonista suele explorar reinos fantásticos",
+      "Una princesa está vinculada a la historia",
+      "Un villano busca poder sobre el reino",
+      "La aventura incluye templos y acertijos",
+      "El protagonista suele usar espada y escudo",
+      "El héroe se llama Link",
+      "La princesa se llama Zelda",
+      "Una saga de aventuras gira alrededor de reliquias antiguas, templos y una princesa de un reino fantástico."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Sonic",
+    "difficulty": "facil",
+    "clues": [
+      "Su protagonista es famoso por su velocidad",
+      "Recolecta objetos circulares durante los niveles",
+      "Un científico es su enemigo recurrente",
+      "Su mejor amigo es un zorro de dos colas",
+      "Los escenarios tienen rampas y bucles",
+      "El villano se llama Dr. Eggman",
+      "El héroe es un erizo azul",
+      "Un veloz personaje azul debe detener a un científico que utiliza animales para alimentar sus máquinas."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "God of War",
+    "difficulty": "facil",
+    "clues": [
+      "Su protagonista pertenece a la mitología",
+      "La saga comenzó inspirada en dioses griegos",
+      "En entregas recientes viaja por tierras nórdicas",
+      "Su arma característica incluye cadenas",
+      "Acompaña a su hijo en una aventura",
+      "Su hijo se llama Atreus",
+      "El protagonista es Kratos",
+      "Un guerrero espartano marcado por la tragedia combate dioses y criaturas de la mitología."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Among Us",
+    "difficulty": "facil",
+    "clues": [
+      "Los participantes deben completar tareas",
+      "Uno o varios jugadores sabotean al grupo",
+      "La partida ocurre en una nave o instalación",
+      "Los jugadores convocan reuniones de emergencia",
+      "Hay que descubrir quién miente",
+      "Los impostores eliminan a los tripulantes",
+      "Los personajes son pequeños astronautas de colores",
+      "Los jugadores deben descubrir quién sabotea una nave espacial mientras realizan tareas en equipo."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Hollow Knight",
+    "difficulty": "intermedio",
+    "clues": [
+      "La aventura ocurre en un reino subterráneo",
+      "El protagonista casi no habla",
+      "El mundo está habitado por insectos",
+      "La exploración conecta zonas muy distintas",
+      "Un pequeño guerrero usa una aguja como arma",
+      "El reino se llama Hallownest",
+      "Su protagonista lleva una máscara blanca",
+      "Un pequeño caballero explora un reino subterráneo habitado por insectos y criaturas misteriosas."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Undertale",
+    "difficulty": "intermedio",
+    "clues": [
+      "La historia ocurre bajo la superficie",
+      "Las decisiones pueden cambiar el desenlace",
+      "Es posible resolver encuentros sin atacar",
+      "Un esqueleto hace bromas constantemente",
+      "Un personaje llamado Toriel guía al protagonista",
+      "El esqueleto más conocido se llama Sans",
+      "Fue creado por Toby Fox",
+      "Un niño cae en un mundo subterráneo donde puede resolver conflictos mediante combates o decisiones pacíficas."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Stardew Valley",
+    "difficulty": "intermedio",
+    "clues": [
+      "El protagonista hereda una propiedad rural",
+      "La aventura permite cultivar y pescar",
+      "Los habitantes del pueblo tienen historias propias",
+      "Hay temporadas y festivales",
+      "El juego fue desarrollado en gran parte por una sola persona",
+      "El pueblo se llama Pelican Town",
+      "Su creador es ConcernedApe",
+      "Un videojuego de granja permite cultivar, criar animales, pescar y relacionarse con los habitantes del pueblo."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Portal",
+    "difficulty": "intermedio",
+    "clues": [
+      "La protagonista despierta en un centro de pruebas",
+      "Los acertijos usan puertas conectadas",
+      "Una inteligencia artificial dirige los experimentos",
+      "La herramienta principal crea portales",
+      "La voz de la inteligencia es sarcástica",
+      "La inteligencia artificial se llama GLaDOS",
+      "La protagonista se llama Chell",
+      "Una protagonista utiliza un dispositivo que conecta espacios distantes para resolver pruebas dentro de un laboratorio experimental."
+    ]
+  },
+  {
+    "category": "videojuegos",
+    "name": "Celeste",
+    "difficulty": "intermedio",
+    "clues": [
+      "La protagonista intenta subir una montaña",
+      "La historia trata también sobre ansiedad y superación",
+      "El juego exige precisión en los saltos",
+      "Una versión oscura de la protagonista la persigue",
+      "La montaña da nombre al juego",
+      "La protagonista se llama Madeline",
+      "Fue desarrollado por el equipo Matt Makes Games",
+      "Una joven montañista enfrenta desafíos físicos y personales mientras intenta llegar a la cima de una montaña."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Spider-Man",
+    "difficulty": "facil",
+    "clues": [
+      "Su vida cambia tras una mordedura",
+      "Combina estudios con responsabilidades heroicas",
+      "Tiene reflejos y fuerza fuera de lo común",
+      "Puede desplazarse entre edificios",
+      "Su sentido especial le advierte del peligro",
+      "Su traje suele ser rojo y azul",
+      "Peter Parker es una de sus identidades más conocidas",
+      "Un joven obtiene habilidades extraordinarias tras la mordedura de un arácnido radiactivo."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Superman",
+    "difficulty": "facil",
+    "clues": [
+      "Llegó a la Tierra desde otro planeta",
+      "Fue criado por una familia de Kansas",
+      "Tiene fuerza y resistencia extraordinarias",
+      "Puede volar y lanzar calor por los ojos",
+      "Su debilidad más conocida es un mineral verde",
+      "Trabaja como periodista en Metrópolis",
+      "Su planeta natal es Krypton",
+      "Un sobreviviente de un planeta destruido protege la Tierra y oculta su identidad trabajando como periodista."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Batman",
+    "difficulty": "facil",
+    "clues": [
+      "No posee poderes sobrenaturales",
+      "Su infancia quedó marcada por una tragedia",
+      "Combate el crimen usando inteligencia y tecnología",
+      "Tiene una mansión y una cueva secreta",
+      "Su ciudad está llena de corrupción",
+      "Su compañero más conocido es Robin",
+      "Su identidad civil es Bruce Wayne",
+      "Un vigilante de una ciudad oscura combate el crimen usando inteligencia, tecnología y entrenamiento físico."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Iron Man",
+    "difficulty": "facil",
+    "clues": [
+      "Es un inventor y empresario millonario",
+      "Su primera armadura fue construida para escapar",
+      "Su tecnología evoluciona con cada aventura",
+      "Su asistente de inteligencia artificial tiene varios nombres",
+      "Forma parte de un equipo de héroes",
+      "Su identidad es Tony Stark",
+      "Su armadura es metálica y roja y dorada",
+      "Un empresario de la industria armamentista construye una armadura avanzada después de vivir una experiencia que cambia su vida."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Hulk",
+    "difficulty": "facil",
+    "clues": [
+      "Su origen está relacionado con radiación gamma",
+      "Es un científico que intenta controlar su ira",
+      "Cuando se enfurece aumenta su fuerza",
+      "Su piel suele ser verde",
+      "A menudo es perseguido por el ejército",
+      "Su alter ego es Bruce Banner",
+      "Su frase famosa alude a que se enfurece",
+      "Un científico se transforma en una criatura gigantesca y poderosa cuando pierde el control de su ira."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Thor",
+    "difficulty": "facil",
+    "clues": [
+      "Está inspirado en una deidad nórdica",
+      "Proviene de Asgard",
+      "Su arma clásica es un martillo",
+      "Puede controlar los rayos",
+      "Tiene un hermano llamado Loki",
+      "Su martillo se llama Mjolnir",
+      "Es hijo de Odín",
+      "Un dios del trueno de origen nórdico utiliza un poderoso martillo para proteger los Nueve Reinos."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Wonder Woman",
+    "difficulty": "facil",
+    "clues": [
+      "Proviene de una isla habitada por guerreras",
+      "Combina fuerza, agilidad y compasión",
+      "Su equipo incluye un lazo especial",
+      "Su historia está ligada a la mitología griega",
+      "Su identidad civil más conocida es Diana Prince",
+      "Su lazo obliga a decir la verdad",
+      "Es una princesa amazona",
+      "Una guerrera de una isla de amazonas abandona su hogar para luchar por la justicia y la paz."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Flash",
+    "difficulty": "facil",
+    "clues": [
+      "Su poder principal está relacionado con la velocidad",
+      "Puede moverse a una rapidez extraordinaria",
+      "Su traje suele ser rojo",
+      "Un rayo aparece como símbolo",
+      "Su ciudad suele ser Central City",
+      "Barry Allen es una de sus identidades",
+      "Es conocido como el hombre más rápido",
+      "Un héroe obtiene velocidad sobrehumana después de un accidente relacionado con un laboratorio científico."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Capitán América",
+    "difficulty": "facil",
+    "clues": [
+      "Fue rechazado inicialmente por su condición física",
+      "Un experimento transformó su cuerpo",
+      "Luchó durante la Segunda Guerra Mundial",
+      "Su arma defensiva tiene forma circular",
+      "Despierta décadas después de su época",
+      "Su escudo está hecho de vibranio en Marvel",
+      "Su identidad es Steve Rogers",
+      "Un soldado de la Segunda Guerra Mundial recibe un suero experimental que aumenta sus capacidades físicas."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Deadpool",
+    "difficulty": "facil",
+    "clues": [
+      "Es un mercenario con humor irreverente",
+      "Suele hablar directamente al público",
+      "Su cuerpo tiene una capacidad de regeneración",
+      "Su traje es rojo y negro",
+      "Usa espadas y armas de fuego",
+      "Su nombre real es Wade Wilson",
+      "Es conocido por romper la cuarta pared",
+      "Un mercenario con habilidades regenerativas es famoso por su humor irreverente y por hablarle al público."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Daredevil",
+    "difficulty": "intermedio",
+    "clues": [
+      "Quedó ciego tras un accidente",
+      "Sus otros sentidos se agudizaron",
+      "Es abogado durante el día",
+      "Combate el crimen en Hell's Kitchen",
+      "Su traje suele ser rojo",
+      "Su enemigo Wilson Fisk es conocido como Kingpin",
+      "Su identidad es Matt Murdock",
+      "Un abogado ciego desarrolla sentidos extraordinarios y combate el crimen durante la noche."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Aquaman",
+    "difficulty": "intermedio",
+    "clues": [
+      "Tiene una conexión especial con el océano",
+      "Puede comunicarse con criaturas marinas",
+      "Su reino se encuentra bajo el agua",
+      "Su arma real es un tridente",
+      "Su cabello suele ser rubio o castaño según la versión",
+      "Es rey de Atlantis",
+      "Su identidad es Arthur Curry",
+      "Un héroe puede comunicarse con criaturas marinas y gobernar los océanos."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Linterna Verde",
+    "difficulty": "intermedio",
+    "clues": [
+      "Su poder depende de la fuerza de voluntad",
+      "Usa un anillo que crea construcciones de energía",
+      "El anillo pertenece a una organización intergaláctica",
+      "Su uniforme suele ser verde y negro",
+      "Hal Jordan es uno de sus portadores más conocidos",
+      "La batería central recarga el anillo",
+      "Pertenece a los Green Lantern Corps",
+      "Un anillo alienígena elige a su portador y le permite crear construcciones de energía mediante la voluntad."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Ant-Man",
+    "difficulty": "intermedio",
+    "clues": [
+      "Puede cambiar de tamaño",
+      "Su traje permite comunicarse con insectos",
+      "Una tecnología especial altera su escala",
+      "Scott Lang es una de sus identidades",
+      "También hubo un científico llamado Hank Pym",
+      "Ha participado en los Vengadores",
+      "Su nombre alude a un insecto pequeño",
+      "Un científico descubre una tecnología que le permite reducir su tamaño hasta niveles diminutos."
+    ]
+  },
+  {
+    "category": "superheroes",
+    "name": "Doctor Strange",
+    "difficulty": "intermedio",
+    "clues": [
+      "Antes de ser héroe fue un cirujano",
+      "Un accidente dañó sus manos",
+      "Buscó ayuda en un lugar remoto",
+      "Aprendió artes místicas",
+      "Protege la realidad de amenazas sobrenaturales",
+      "Su capa tiene voluntad propia",
+      "Su nombre es Stephen Strange",
+      "Un cirujano reconocido aprende a manipular las artes místicas después de sufrir un accidente que cambia su carrera."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Joker",
+    "difficulty": "facil",
+    "clues": [
+      "Su origen cambia según la versión",
+      "Su apariencia suele incluir maquillaje",
+      "Tiene una risa muy reconocible",
+      "Disfruta sembrar caos en Gotham",
+      "Su rival más famoso viste como un murciélago",
+      "Su cabello suele ser verde",
+      "Es el archienemigo de Batman",
+      "Un criminal de sonrisa permanente convierte el caos y las bromas macabras en su forma de aterrorizar una ciudad."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Thanos",
+    "difficulty": "facil",
+    "clues": [
+      "Busca reunir objetos de poder cósmico",
+      "Cree que el universo está desequilibrado",
+      "Su piel suele ser morada",
+      "Su objetivo afecta a la mitad de los seres vivos",
+      "Usa un guantelete especial",
+      "Reúne las Gemas del Infinito",
+      "Es conocido como el Titán Loco",
+      "Un conquistador intergaláctico busca reunir artefactos cósmicos para imponer su visión del equilibrio universal."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Darth Vader",
+    "difficulty": "facil",
+    "clues": [
+      "Fue un guerrero que cayó al lado oscuro",
+      "Su respiración mecánica es inconfundible",
+      "Viste una armadura negra",
+      "Usa una espada de energía roja",
+      "Tiene una relación familiar central en la saga",
+      "Su maestro fue el Emperador",
+      "Antes se llamaba Anakin Skywalker",
+      "Un antiguo caballero jedi termina convertido en uno de los servidores más temidos del lado oscuro."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Voldemort",
+    "difficulty": "facil",
+    "clues": [
+      "Busca vencer a la muerte",
+      "Teme profundamente a un joven mago",
+      "Dividió su alma en varios objetos",
+      "Su aspecto pierde rasgos humanos",
+      "Sus seguidores son llamados mortífagos",
+      "Su nombre original fue Tom Riddle",
+      "Su rival tiene una cicatriz en forma de rayo",
+      "Un hechicero oscuro teme a la muerte y divide su alma para intentar alcanzar la inmortalidad."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Cruella de Vil",
+    "difficulty": "facil",
+    "clues": [
+      "Su obsesión gira alrededor de un tipo de animal",
+      "Quiere convertir pieles en prendas de lujo",
+      "Su cabello es mitad blanco y mitad negro",
+      "Es una antagonista del universo Disney",
+      "Persigue cachorros dálmatas",
+      "Su nombre juega con la palabra cruel",
+      "Su historia está ligada a 101 dálmatas",
+      "Una mujer obsesionada con la moda desea utilizar pieles de animales para crear un abrigo extravagante."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Drácula",
+    "difficulty": "facil",
+    "clues": [
+      "Es una figura clásica del terror",
+      "Se alimenta de sangre",
+      "La luz del sol suele ser peligrosa para él",
+      "Puede transformarse en murciélago en algunas versiones",
+      "Su historia se relaciona con Transilvania",
+      "Se le asocia con castillos y colmillos",
+      "Bram Stoker escribió la novela que lo hizo famoso",
+      "Un conde de Transilvania se convirtió en uno de los vampiros más famosos de la literatura y el cine."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Úrsula",
+    "difficulty": "facil",
+    "clues": [
+      "Vive en el fondo del mar",
+      "Hace tratos que suelen perjudicar a otros",
+      "Su magia está relacionada con tentáculos",
+      "Quiere controlar el reino submarino",
+      "Le ofrece un contrato a una joven sirena",
+      "Sus dos anguilas se llaman Flotsam y Jetsam",
+      "Es la bruja del mar de La sirenita",
+      "Una hechicera marina hace pactos con quienes desean cambiar su destino, pero siempre exige un precio."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Scar",
+    "difficulty": "facil",
+    "clues": [
+      "Pertenece a una familia real animal",
+      "Siente celos de quien heredará el trono",
+      "Tiene una cicatriz en el rostro",
+      "Manipula a otros para conseguir poder",
+      "Forma una alianza con hienas",
+      "Es hermano de Mufasa",
+      "Su sobrino es Simba",
+      "Un león resentido conspira para quedarse con el trono que pertenece a su hermano."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Freddy Krueger",
+    "difficulty": "facil",
+    "clues": [
+      "Ataca cuando las personas duermen",
+      "Su presencia está ligada a pesadillas",
+      "Tiene un rostro quemado",
+      "Usa un guante con cuchillas",
+      "Su suéter tiene rayas rojas y verdes",
+      "Persigue a jóvenes en sus sueños",
+      "Su escenario clásico es Elm Street",
+      "Un asesino sobrenatural invade los sueños de sus víctimas y las persigue con una aterradora apariencia."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Duende Verde",
+    "difficulty": "facil",
+    "clues": [
+      "Es un enemigo de un héroe arácnido",
+      "Usa tecnología militar avanzada",
+      "Se desplaza en una tabla voladora",
+      "Su identidad clásica es un empresario",
+      "Su risa y bombas son características",
+      "Su nombre civil más conocido es Norman Osborn",
+      "Su rival principal es Spider-Man",
+      "Un empresario se convierte en un enemigo de un héroe arácnido tras un experimento que sale mal."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Hannibal Lecter",
+    "difficulty": "intermedio",
+    "clues": [
+      "Es un personaje de novelas de suspenso",
+      "Tiene formación como psiquiatra",
+      "Es extremadamente culto y refinado",
+      "Ayuda a una agente del FBI mientras la manipula",
+      "Su comportamiento es aterradoramente sereno",
+      "Anthony Hopkins lo interpretó en el cine",
+      "Tiene una afición macabra por la carne humana",
+      "Un psiquiatra brillante esconde una afición monstruosa detrás de sus modales refinados."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Agatha Harkness",
+    "difficulty": "intermedio",
+    "clues": [
+      "Su historia está vinculada a la brujería",
+      "Puede manipular energía mágica",
+      "Aparece en una comunidad aparentemente normal",
+      "Su pasado se remonta a los juicios de Salem",
+      "Se hace pasar por una vecina curiosa",
+      "Su personaje aparece en WandaVision",
+      "Su nombre es Agatha",
+      "Una poderosa hechicera ha vivido durante siglos y conoce secretos de la magia."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Sauron",
+    "difficulty": "intermedio",
+    "clues": [
+      "Busca dominar la Tierra Media",
+      "Su poder está ligado a un objeto forjado",
+      "Su presencia se representa con un ojo ardiente",
+      "Tiene ejércitos de orcos",
+      "Su fortaleza se encuentra en Mordor",
+      "Forjó el Anillo Único",
+      "Es el gran enemigo de El señor de los anillos",
+      "Un señor oscuro busca recuperar un objeto de poder que le permitiría dominar la Tierra Media."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "La Reina de Corazones",
+    "difficulty": "intermedio",
+    "clues": [
+      "Gobierna un mundo absurdo",
+      "Su temperamento es explosivo",
+      "Suele ordenar castigos desproporcionados",
+      "Su ejército está formado por naipes",
+      "Su frase más temida ordena una decapitación",
+      "Aparece en una aventura de Alicia",
+      "Es la monarca del País de las Maravillas",
+      "Una monarca temperamental ordena castigos absurdos y gobierna un reino lleno de naipes vivientes."
+    ]
+  },
+  {
+    "category": "villanos",
+    "name": "Agent Smith",
+    "difficulty": "intermedio",
+    "clues": [
+      "Es una inteligencia artificial con apariencia humana",
+      "Su mundo parece una simulación",
+      "Persigue a quienes descubren la verdad",
+      "Puede replicarse en otros cuerpos",
+      "Viste traje oscuro y gafas",
+      "Es enemigo de Neo",
+      "Aparece en la saga Matrix",
+      "Un programa informático con apariencia humana considera a la humanidad una amenaza para el sistema."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "El Chapulín Colorado",
+    "difficulty": "facil",
+    "clues": [
+      "Es un héroe que aparece cuando alguien lo necesita",
+      "Su valentía suele ser mayor que su habilidad",
+      "Tiene antenitas que detectan peligros",
+      "Su traje es rojo y amarillo",
+      "Usa un arma llamada chipote chillón",
+      "Su frase incluye que no contaban con su astucia",
+      "Fue creado por Chespirito",
+      "Un héroe vestido de rojo y amarillo suele combatir injusticias con un chipote y frases llenas de humor."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "Chespirito",
+    "difficulty": "facil",
+    "clues": [
+      "Fue escritor, actor y productor mexicano",
+      "Creó varios personajes de comedia",
+      "Su apodo alude a un insecto pequeño",
+      "Interpretó a un niño de vecindad",
+      "También dio vida a un héroe torpe",
+      "Su nombre artístico fue inspirado por Shakespeare",
+      "Su nombre real era Roberto Gómez Bolaños",
+      "Fue un creador y comediante mexicano que dio vida a numerosos personajes de televisión."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "La India María",
+    "difficulty": "facil",
+    "clues": [
+      "Fue un personaje cómico del cine mexicano",
+      "Su vestuario incluía trenzas y ropa tradicional",
+      "Representaba a una mujer indígena de origen humilde",
+      "Su humor abordaba choques culturales",
+      "La interpretó María Elena Velasco",
+      "Protagonizó películas como Tonta, tonta, pero no tanto",
+      "Su personaje se llamaba María Nicolasa Cruz",
+      "Una mujer de origen indígena protagonizó comedias en las que enfrentaba situaciones cotidianas con ingenio."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "Don Ramón",
+    "difficulty": "facil",
+    "clues": [
+      "Vive en una vecindad",
+      "Tiene una hija llamada La Chilindrina",
+      "Suele evitar pagar la renta",
+      "Usa gorra y camiseta oscura",
+      "El señor Barriga suele buscarlo",
+      "Su frase recurrente es una negativa a trabajar",
+      "Ramón Valdés interpretó al personaje",
+      "Un vecino de una vecindad siempre está endeudado y suele intentar evitar problemas con el dueño del lugar."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "Quico",
+    "difficulty": "facil",
+    "clues": [
+      "Es un niño de una vecindad",
+      "Suele presumir sus juguetes",
+      "Tiene cachetes muy inflados",
+      "Su madre lo sobreprotege",
+      "Se pelea con El Chavo",
+      "Su traje de marinero es reconocible",
+      "Carlos Villagrán interpretó al personaje",
+      "Un niño de una vecindad presume riqueza, juega con una pelota y suele pronunciar mal algunas palabras."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "Doña Florinda",
+    "difficulty": "facil",
+    "clues": [
+      "Vive en una vecindad",
+      "Es madre de un niño presumido",
+      "Suele usar ruleros en el cabello",
+      "Tiene una relación con un profesor",
+      "Se molesta con facilidad con sus vecinos",
+      "Su hijo es Quico",
+      "Su pareja es el Profesor Jirafales",
+      "Una madre estricta de la vecindad suele regañar a los niños y defender su posición social."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "Pedro Infante",
+    "difficulty": "facil",
+    "clues": [
+      "Fue una figura emblemática de la Época de Oro del cine mexicano",
+      "También fue cantante de rancheras",
+      "Protagonizó Nosotros los pobres",
+      "Interpretó a Pepe el Toro",
+      "Su voz aparece en canciones como Amorcito corazón",
+      "Trabajó en cine junto a Blanca Estela Pavón",
+      "Falleció en un accidente aéreo",
+      "Fue una de las grandes figuras de la Época de Oro del cine mexicano y destacó también como cantante."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "Tin Tan",
+    "difficulty": "facil",
+    "clues": [
+      "Fue actor y comediante mexicano",
+      "Su estilo mezclaba humor y música",
+      "Popularizó un lenguaje lleno de anglicismos",
+      "Apareció en películas de la Época de Oro",
+      "Su personaje solía vestir como pachuco",
+      "Su nombre real era Germán Valdés",
+      "Era hermano de Ramón Valdés",
+      "Un comediante mexicano popularizó un personaje elegante, ingenioso y de hablar peculiar."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "El Chavo",
+    "difficulty": "facil",
+    "clues": [
+      "Es un niño que vive en una vecindad",
+      "A menudo busca comida",
+      "Su ropa incluye tirantes y gorra",
+      "Se esconde en un barril",
+      "Su mejor amigo es Quico, aunque discuten",
+      "Suele decir que fue sin querer queriendo",
+      "Roberto Gómez Bolaños lo interpretó",
+      "Un niño huérfano vive en una vecindad y suele esconderse dentro de un barril."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "Chabelo",
+    "difficulty": "facil",
+    "clues": [
+      "Fue conductor de un programa infantil",
+      "Su personaje tenía voz aguda",
+      "Usaba pantalones cortos y tirantes",
+      "Su programa se transmitía los domingos",
+      "Era famoso por concursos y catafixias",
+      "Su nombre real era Xavier López",
+      "Su programa se llamó En familia con Chabelo",
+      "Durante décadas condujo un programa infantil dominical que se convirtió en tradición televisiva."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "María Félix",
+    "difficulty": "intermedio",
+    "clues": [
+      "Fue una actriz mexicana de fuerte personalidad",
+      "La prensa la apodó La Doña",
+      "Protagonizó películas de la Época de Oro",
+      "Trabajó en cine mexicano y europeo",
+      "Su imagen se asoció con elegancia y carácter",
+      "Una película famosa suya es Doña Bárbara",
+      "Su apodo se convirtió en parte de su leyenda",
+      "Fue una actriz mexicana reconocida por su carácter fuerte y por una presencia imponente en pantalla."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "Dolores del Río",
+    "difficulty": "intermedio",
+    "clues": [
+      "Fue una actriz mexicana de proyección internacional",
+      "Trabajó en Hollywood durante el cine mudo y sonoro",
+      "Regresó a México para protagonizar cine nacional",
+      "Fue una figura destacada de la Época de Oro",
+      "Participó en María Candelaria",
+      "Compartió pantalla con Pedro Armendáriz",
+      "Su carrera también incluyó producciones estadounidenses",
+      "Triunfó en el cine mexicano y también participó en producciones de Hollywood durante la época dorada."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "Frida Kahlo",
+    "difficulty": "intermedio",
+    "clues": [
+      "Su obra está ligada al arte del siglo veinte",
+      "Padeció un accidente que marcó su vida",
+      "Pintó numerosos autorretratos",
+      "Su obra mezcla símbolos personales y mexicanos",
+      "Estuvo casada con Diego Rivera",
+      "Su casa azul se convirtió en museo",
+      "Una de sus obras se titula Las dos Fridas",
+      "Sus autorretratos y pinturas exploran el dolor, la identidad y la cultura mexicana mediante imágenes simbólicas."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "Lola Beltrán",
+    "difficulty": "intermedio",
+    "clues": [
+      "Fue una cantante mexicana de música ranchera",
+      "Su voz se asocia con grandes escenarios",
+      "Interpretó canciones de José Alfredo Jiménez",
+      "También actuó en cine y televisión",
+      "Se le conocía como Lola la Grande",
+      "Una de sus canciones emblemáticas es Cucurrucucú paloma",
+      "Su apellido artístico es Beltrán",
+      "Fue una cantante de música ranchera reconocida por su potente voz y sus interpretaciones tradicionales."
+    ]
+  },
+  {
+    "category": "mexicanos",
+    "name": "Germán Valdés",
+    "difficulty": "intermedio",
+    "clues": [
+      "Fue actor y comediante mexicano",
+      "Su personaje se inspiró en la cultura pachuco",
+      "Usaba caló y palabras en inglés",
+      "Participó en películas musicales y cómicas",
+      "Su hermano también fue comediante",
+      "Su nombre artístico fue Tin Tan",
+      "Su hermano era Ramón Valdés",
+      "Fue un actor y comediante mexicano conocido por su personaje de humor físico y vestimenta característica."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Shakira",
+    "difficulty": "facil",
+    "clues": [
+      "Nació en Barranquilla, Colombia",
+      "Combina pop con ritmos latinos y árabes",
+      "Es conocida por su movimiento de caderas",
+      "Grabó canciones en español e inglés",
+      "Su álbum Laundry Service amplió su público internacional",
+      "Cantó Waka Waka para un mundial de fútbol",
+      "Una canción suya habla de una loba",
+      "Una de sus canciones más conocidas utiliza la imagen de un animal nocturno para hablar de libertad y deseo."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Juan Gabriel",
+    "difficulty": "facil",
+    "clues": [
+      "Fue compositor y cantante mexicano",
+      "Su infancia estuvo marcada por dificultades",
+      "Escribió canciones para numerosos artistas",
+      "Su estilo mezclaba balada, ranchera y pop",
+      "Su público lo llamaba El Divo de Juárez",
+      "Una de sus canciones más conocidas es Querida",
+      "Interpretó Amor eterno",
+      "Fue un cantautor mexicano famoso por sus baladas y por escribir canciones que se volvieron clásicos populares."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Bad Bunny",
+    "difficulty": "facil",
+    "clues": [
+      "Es un artista puertorriqueño",
+      "Comenzó publicando música en internet",
+      "Su estilo combina reguetón, trap y otros géneros",
+      "Ha colaborado con artistas de distintos países",
+      "Su álbum Un verano sin ti tuvo gran impacto",
+      "También participó en la lucha libre",
+      "Su nombre real es Benito Antonio Martínez Ocasio",
+      "Es una figura puertorriqueña del género urbano que mezcla reguetón, trap y otros ritmos caribeños."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Taylor Swift",
+    "difficulty": "facil",
+    "clues": [
+      "Comenzó su carrera dentro de la música country",
+      "Escribe muchas de sus canciones",
+      "Sus álbumes suelen tener eras visuales distintas",
+      "Ha regrabado discos para recuperar control de su catálogo",
+      "Su gira The Eras Tour fue un fenómeno mundial",
+      "Uno de sus álbumes se titula 1989",
+      "Sus seguidores son conocidos como Swifties",
+      "Ha convertido experiencias personales y relaciones amorosas en álbumes que suelen incluir pistas numeradas por edad."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Luis Miguel",
+    "difficulty": "facil",
+    "clues": [
+      "Es un cantante nacido en Puerto Rico y criado en México",
+      "Comenzó su carrera siendo niño",
+      "Interpreta baladas, boleros y pop",
+      "Su álbum Romance popularizó boleros",
+      "Es conocido como El Sol de México",
+      "Una de sus canciones famosas es La incondicional",
+      "Su serie biográfica se estrenó en televisión",
+      "Es conocido por su potente voz y por interpretar baladas románticas en español desde muy joven."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Adele",
+    "difficulty": "facil",
+    "clues": [
+      "Es una cantante británica",
+      "Su voz se caracteriza por un registro potente",
+      "Sus álbumes suelen llevar edades como título",
+      "Uno de sus discos se llama 21",
+      "Una canción suya se titula Rolling in the Deep",
+      "Ganó reconocimiento mundial con Someone Like You",
+      "Su álbum 25 incluye Hello",
+      "Una balada sobre una relación terminada se convirtió en uno de los mayores éxitos de una cantante británica."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Queen",
+    "difficulty": "facil",
+    "clues": [
+      "Es una banda británica de rock",
+      "Su vocalista tenía una presencia escénica extraordinaria",
+      "Una canción suya mezcla ópera y rock",
+      "Su guitarrista creó una guitarra llamada Red Special",
+      "Su música incluye We Will Rock You",
+      "Su vocalista fue Freddie Mercury",
+      "Su álbum incluye Bohemian Rhapsody",
+      "Una banda británica de rock mezcló armonías vocales, teatralidad y composiciones que cruzan géneros musicales."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "The Beatles",
+    "difficulty": "facil",
+    "clues": [
+      "Fue una banda originaria de Liverpool",
+      "Cambió la música popular de los años sesenta",
+      "Sus integrantes experimentaron con sonidos de estudio",
+      "Una canción suya menciona un submarino amarillo",
+      "Su último concierto público fue en una azotea",
+      "Sus integrantes incluían a Lennon y McCartney",
+      "Grabaron Abbey Road",
+      "Una banda británica de Liverpool revolucionó la música popular con sus armonías y experimentación en el estudio."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Metallica",
+    "difficulty": "facil",
+    "clues": [
+      "Es una banda estadounidense de heavy metal",
+      "Su sonido ayudó a definir el thrash metal",
+      "Una de sus canciones más famosas empieza con una introducción suave",
+      "Su álbum más vendido tiene una portada negra",
+      "Su canción One incluye una historia bélica",
+      "Su mascota es un personaje llamado Scary Guy",
+      "Su álbum más conocido es Metallica, también llamado The Black Album",
+      "Una banda estadounidense de heavy metal se hizo famosa por sus riffs rápidos y conciertos de gran energía."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Maná",
+    "difficulty": "facil",
+    "clues": [
+      "Es una banda de rock en español",
+      "Se formó en Guadalajara",
+      "Su vocalista tiene una voz muy reconocible",
+      "Una de sus canciones habla de un muelle",
+      "También grabó Rayando el sol",
+      "Su vocalista es Fher Olvera",
+      "Su álbum ¿Dónde jugarán los niños? fue un éxito",
+      "Una banda mexicana de rock en español alcanzó éxito internacional con canciones sobre amor, nostalgia y crítica social."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Soda Stereo",
+    "difficulty": "intermedio",
+    "clues": [
+      "Fue una banda argentina de rock",
+      "Su sonido marcó el rock en español",
+      "Su vocalista también tuvo carrera solista",
+      "Una canción famosa menciona una persiana americana",
+      "Realizó una gira de regreso llamada Me verás volver",
+      "Su guitarrista era Gustavo Cerati",
+      "Su último álbum de estudio fue Sueño Stereo",
+      "Un grupo argentino de rock en español marcó a varias generaciones con su sonido y sus letras poéticas."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "David Bowie",
+    "difficulty": "intermedio",
+    "clues": [
+      "Fue un artista británico que cambió de imagen muchas veces",
+      "Creó personajes escénicos como Ziggy Stardust",
+      "Su música cruzó rock, pop y electrónica",
+      "Una de sus canciones más famosas habla del espacio",
+      "Actuó en cine y televisión",
+      "Su álbum incluye Starman",
+      "Su alter ego más conocido fue Ziggy Stardust",
+      "Un artista británico cambió repetidamente de imagen y creó personajes escénicos que marcaron la cultura pop."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Amy Winehouse",
+    "difficulty": "intermedio",
+    "clues": [
+      "Fue una cantante británica de voz profunda",
+      "Su estilo combinaba soul, jazz y R&B",
+      "Su imagen incluía un peinado alto característico",
+      "Su segundo álbum ganó varios premios",
+      "Una canción suya menciona rehabilitación",
+      "Su álbum más conocido se llama Back to Black",
+      "Su vida inspiró un documental y una película biográfica",
+      "Una cantante británica fusionó soul, jazz y R&B, y destacó por una voz profunda y un estilo retro."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Chavela Vargas",
+    "difficulty": "intermedio",
+    "clues": [
+      "Fue una intérprete asociada a la música ranchera",
+      "Nació en Costa Rica y desarrolló su carrera en México",
+      "Su voz era grave y expresiva",
+      "Interpretaba canciones sin el acompañamiento tradicional de mariachi en ocasiones",
+      "Fue cercana a artistas y cineastas mexicanos",
+      "Una canción emblemática suya es La llorona",
+      "Su nombre artístico fue Chavela Vargas",
+      "Una intérprete nacida en Costa Rica y nacionalizada mexicana destacó por su voz rasposa y sus rancheras llenas de sentimiento."
+    ]
+  },
+  {
+    "category": "musica",
+    "name": "Gustavo Cerati",
+    "difficulty": "intermedio",
+    "clues": [
+      "Fue músico y compositor argentino",
+      "Formó parte de una banda fundamental del rock en español",
+      "También desarrolló una carrera solista",
+      "Su guitarra y producción marcaron un estilo propio",
+      "Grabó el álbum Bocanada",
+      "Fue vocalista de Soda Stereo",
+      "Una de sus canciones solistas es Crimen",
+      "Fue guitarrista y compositor argentino, reconocido por su trabajo en una influyente banda de rock y su carrera solista."
+    ]
+  }
+]

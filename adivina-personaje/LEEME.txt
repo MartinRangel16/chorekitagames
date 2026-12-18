@@ -1,0 +1,19 @@
+ADIVINA EL PERSONAJE — PWA v1.0
+
+- 150 entradas: 10 categorías, 15 elementos por categoría.
+- 10 personajes fáciles y 5 intermedios por categoría.
+- Ocho pistas propias por personaje: 1,200 pistas en total.
+- Dificultad Fácil, Intermedio y Aleatorio.
+- Modo individual y modo para pasar el celular.
+- 5, 10, 15 o 20 rondas.
+- Puntuación: 100, 90, 80, 70, 60, 50, 40 o 30 puntos según la pista.
+- Instalable como PWA y preparada para funcionar sin conexión.
+
+INSTALACIÓN Y PRUEBA EN WINDOWS 11
+1. Extrae el ZIP y abre la carpeta en Visual Studio Code.
+2. Ejecuta index.html con Live Server.
+3. Abre la dirección local en Chrome o Edge y usa el icono Instalar.
+4. Abre la aplicación una vez con conexión local y vuelve a cargarla para que el Service Worker guarde los archivos.
+
+No abras index.html con doble clic: el navegador puede bloquear la carga del banco JSON y el Service Worker.
+El proyecto no requiere cuenta, base de datos ni servicios externos.

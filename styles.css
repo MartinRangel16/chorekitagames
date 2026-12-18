@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap');
+:root{color-scheme:dark;--bg:#101019;--panel:#191925;--line:#343344;--muted:#a5a2b4;--white:#fff;--gold:#ffd166}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#34213e 0%,#171522 42%,var(--bg) 78%);color:var(--white);font-family:'DM Sans',Arial,sans-serif}
+.shell{width:min(1120px,100% - 36px);margin:auto}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:.13em;font-size:13px}
+.brand-icon{display:grid;place-items:center;width:32px;height:32px;border:1px solid var(--gold);border-radius:10px;color:var(--gold);font-size:20px}
+.brand b{color:var(--gold)}
+.edition{font-size:10px;letter-spacing:.18em;color:#aaa5b8;font-weight:700}
+.hero{text-align:center;padding:65px 0 48px}
+.eyebrow{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);font-size:10px;letter-spacing:.24em;font-weight:800}
+.eyebrow span{height:1px;width:30px;background:#b88d49}
+h1,h2{font-family:'Barlow Condensed',Impact,sans-serif}
+.hero h1{font-size:clamp(48px,8vw,86px);line-height:.86;letter-spacing:.015em;margin:22px 0 17px;font-weight:900}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero>p{color:#c0bdca;font-size:15px;margin:0}
+.hero-stats{display:flex;align-items:center;justify-content:center;gap:28px;margin-top:30px}
+.hero-stats div{display:grid;gap:2px}
+.hero-stats strong{font:800 25px 'Barlow Condensed';color:var(--gold)}
+.hero-stats small{font-size:9px;letter-spacing:.16em;color:#aaa6b7}
+.hero-stats i{height:30px;width:1px;background:#ffffff28}
+.games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding-bottom:48px}
+.game-card{--accent:#ffcc62;--accent2:#e4473f;position:relative;display:flex;flex-direction:column;min-width:0;overflow:hidden;background:linear-gradient(155deg,#242332,#171722 72%);border:1px solid #ffffff20;border-radius:18px;padding:17px;box-shadow:0 16px 40px #0005;transition:transform .2s,border-color .2s}
+.game-card:hover{transform:translateY(-5px);border-color:var(--accent)}
+.guess{--accent:#f2a65a;--accent2:#d46b35}
+.impostor{--accent:#8fd5cf;--accent2:#4d9f9d}
+.card-top{display:flex;align-items:center;justify-content:space-between}
+.number,.genre{font-size:9px;letter-spacing:.17em;font-weight:800;color:var(--accent)}
+.game-icon{font-size:20px}
+.art{height:190px;position:relative;display:grid;place-items:center;overflow:hidden;margin:13px 0 17px;border-radius:12px;background:radial-gradient(circle at 50% 45%,color-mix(in srgb,var(--accent2) 45%,transparent),transparent 65%),#101019}
+.art:before{content:"";position:absolute;inset:12px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:50%}
+.orbit{position:absolute;border:1px solid color-mix(in srgb,var(--accent) 65%,transparent);border-radius:50%;transform:rotate(-25deg)}
+.orbit-one{width:142px;height:142px}.orbit-two{width:185px;height:90px;transform:rotate(35deg)}
+.truth-token{z-index:1;display:grid;place-items:center;width:94px;height:94px;border-radius:50%;background:linear-gradient(145deg,#f7d46f,#e34b42);border:5px solid #ffe8a2;box-shadow:0 8px 30px #0008;color:#fff;font:900 54px 'Barlow Condensed';text-shadow:0 3px 5px #762c2c}
+.art-label{position:absolute;bottom:12px;font-size:9px;letter-spacing:.25em;font-weight:900;color:#fff9}
+.question-card{position:absolute;display:grid;place-items:center;width:66px;height:92px;border:2px solid var(--accent);border-radius:9px;background:linear-gradient(145deg,#343044,#171722);color:var(--accent);font:900 54px 'Barlow Condensed';box-shadow:0 12px 25px #0008}
+.q-one{transform:translate(-42px,3px) rotate(-17deg)}.q-two{transform:translate(42px,3px) rotate(17deg)}.q-three{transform:translateY(-8px);background:linear-gradient(145deg,#5b3a34,#211a25)}
+.mask{font-size:95px;color:var(--accent);filter:drop-shadow(0 12px 12px #0009);z-index:1}.mask-shadow{position:absolute;width:145px;height:35px;bottom:45px;border-radius:50%;background:#0007;filter:blur(12px)}
+.card-copy{flex:1}
+.card-copy h2{font-size:34px;line-height:.93;margin:8px 0 10px;letter-spacing:.02em}
+.card-copy h2 i{font-size:22px;color:var(--accent);font-style:normal}
+.card-copy p{font-size:12px;line-height:1.6;color:#b8b5c3;margin:0 0 19px;min-height:58px}
+.launch{display:flex;justify-content:space-between;align-items:center;padding:14px 15px;border-radius:10px;background:var(--accent2);color:#fff;text-decoration:none;font-size:11px;font-weight:900;letter-spacing:.12em;border:1px solid color-mix(in srgb,var(--accent) 65%,white);box-shadow:0 5px 0 color-mix(in srgb,var(--accent2) 65%,black);transition:filter .15s,transform .15s}
+.launch:hover{filter:brightness(1.13);transform:translateY(-2px)}
+.launch b{font-size:19px}
+footer{text-align:center;border-top:1px solid #ffffff18;padding:24px 0 35px;color:var(--gold);font-size:9px;letter-spacing:.2em;font-weight:800}
+footer p{color:#b7b3c1;letter-spacing:0;font-size:12px;font-weight:500;margin:7px 0}
+footer small{color:#777486;letter-spacing:.08em;font-weight:500}
+@media(max-width:800px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}.game-card:last-child{grid-column:1/-1}.game-card:last-child .art{height:160px}}
+@media(max-width:560px){.shell{width:min(100% - 24px,420px)}.topbar{height:62px}.edition{font-size:8px}.hero{padding:48px 0 32px}.hero>p{font-size:13px;max-width:290px;margin:auto;line-height:1.5}.games{grid-template-columns:1fr;gap:14px;padding-bottom:32px}.game-card,.game-card:last-child{grid-column:auto;padding:15px}.art,.game-card:last-child .art{height:155px}.card-copy p{min-height:0}.hero-stats{margin-top:24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.brand-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}

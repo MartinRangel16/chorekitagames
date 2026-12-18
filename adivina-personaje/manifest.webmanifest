@@ -1,0 +1,19 @@
+{
+  "name": "Adivina el personaje",
+  "short_name": "Adivina",
+  "description": "Juego de pistas progresivas con 150 personajes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffaf5",
+  "theme_color": "#fffaf5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Arcade de Fiesta",
+  "short_name": "Arcade Fiesta",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101019",
+  "theme_color": "#101019",
+  "lang": "es",
+  "description": "Tres juegos para compartir y divertirse."
+}
